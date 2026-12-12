@@ -1,0 +1,6 @@
+Belmonte Android 2.1 - emulador Android Studio
+El backend usa el Gateway http://10.0.2.2:8080/. Mantener Eureka, los servicios y XAMPP iniciados.
+La variante release permite HTTP exclusivamente al host 10.0.2.2 por configuracion de red de laboratorio. No usar HTTP con datos reales.
+Para telefono fisico usar HTTPS y BELMONTE_API_URL en gradle.properties; el Gateway debe estar accesible. La excepcion de laboratorio no habilita otras IP en release.
+Para probar: iniciar sesion, cotizar, aceptar y reservar; ir a Mis reservas, abrir pasarela, aprobar prueba y verificar. Asignar desde admin, iniciar/finalizar desde conductor.
+Regenerar APK release firmado con el mismo .jks anterior. No se ha compilado esta revision en Android Studio dentro de este entorno.
